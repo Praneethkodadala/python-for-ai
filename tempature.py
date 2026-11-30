@@ -58,4 +58,3 @@ plt.tight_layout()
 # Save the plot
 plt.savefig('weather_chart.png')
 plt.show()
-   
